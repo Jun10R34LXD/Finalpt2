@@ -1,3 +1,8 @@
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.util.Scanner;
 /**
  * Athlete is a Person who competes in an event at the Olympics. It can read
  * a list of athletes from a csv file into an array and append that array to
@@ -7,11 +12,7 @@
  * @since 12/19/2026
  * @version v1.0
  */
-import java.io.File;
-import java.io.FileWriter;
-import java.io.IOException;
-import java.io.PrintWriter;
-import java.util.Scanner;
+
 public class Athlete extends Person {
 
     /** Number of Athletes in the csv file and in the array. */
